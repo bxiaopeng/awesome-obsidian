@@ -8,7 +8,7 @@ A community guide to Obsidian resources, use cases and workflows. Read this cata
 
 
 <!-- catalog:start -->
-232 entries · 15 illustrated themes · 7 workflow guides
+233 entries · 15 illustrated themes · 7 workflow guides
 
 ## Start with a task
 
@@ -36,7 +36,7 @@ A community guide to Obsidian resources, use cases and workflows. Read this cata
 - [Tools & integrations](#category-integrations) · 22
 - [Workflows](#category-workflows) · 7
 - [Methods](#category-methods) · 10
-- [Learning & community](#category-learning) · 12
+- [Learning & community](#category-learning) · 13
 - [Development](#category-development) · 13
 
 <a id="category-official"></a>
@@ -605,6 +605,7 @@ Model APIs, subscriptions and cloud services may have separate costs.
   Filter by your device combination before following setup steps; desktop support does not imply equivalent mobile support.
 - <a id="resource-plugin-security-guide"></a>[Community plugin security](https://help.obsidian.md/Extending+Obsidian/Plugin+security) — Understand community plugin capabilities and the role of Restricted Mode.
   Read before installing plugins or connecting AI to a vault; directory inclusion does not provide fine-grained permission isolation.
+- <a id="resource-bases-helper-guides"></a>[Bases Helper Guides](https://baseshelper.com/guides/) — Practical Bases guides for reading trackers, formulas, date grouping and filters, with example vaults.
 
 
 <a id="category-development"></a>

@@ -2,7 +2,7 @@
 
 [English](../README.md) · [中文](../README.zh-CN.md)
 
-232 条内容 · 15 个带图主题 · 7 篇场景指南
+233 条内容 · 15 个带图主题 · 7 篇场景指南
 
 ## 从你想做的事开始
 
@@ -30,7 +30,7 @@
 - [搭配工具与集成](#category-integrations) · 22
 - [场景与工作流](#category-workflows) · 7
 - [理念与方法](#category-methods) · 10
-- [学习与社区](#category-learning) · 12
+- [学习与社区](#category-learning) · 13
 - [开发与生态项目](#category-development) · 13
 
 <a id="category-official"></a>
@@ -599,6 +599,7 @@
   先按自己的设备组合筛选，再看配置步骤；不要把桌面端可用直接理解成手机端同样可用。
 - <a id="resource-plugin-security-guide"></a>[社区插件权限与安全说明](https://help.obsidian.md/Extending+Obsidian/Plugin+security) — 了解社区插件能够访问哪些资源，以及受限模式的作用。
   适合安装插件或让 AI 接入资料库前阅读；插件具有应用级访问能力，不能把插件目录收录视为细粒度权限隔离。
+- <a id="resource-bases-helper-guides"></a>[Bases Helper Guides](https://baseshelper.com/guides/) — 通过阅读追踪、公式排错、日期分组和筛选示例学习 Obsidian Bases，并提供示例库。
 
 
 <a id="category-development"></a>

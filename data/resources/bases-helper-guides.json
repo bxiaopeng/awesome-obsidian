@@ -1,0 +1,70 @@
+{
+  "id": "bases-helper-guides",
+  "type": "article",
+  "category": "learning",
+  "secondary_categories": [],
+  "scenarios": [
+    "knowledge"
+  ],
+  "tags": [
+    "bases",
+    "tutorial"
+  ],
+  "pricing": "free",
+  "cost_note": {
+    "en": "Free resource; external services may have separate charges.",
+    "zh-cn": "资源免费，外部服务可能单独收费。"
+  },
+  "openness": "not-applicable",
+  "license": null,
+  "platforms": [
+    "not-applicable"
+  ],
+  "languages": [
+    "en"
+  ],
+  "level": "index",
+  "publication": "listed",
+  "status": "documented",
+  "sources": [
+    {
+      "title": "Bases Helper Guides",
+      "url": "https://baseshelper.com/guides/",
+      "checked_at": "2026-11-01",
+      "supports": "Guides for reading trackers, formulas, dates and filters in Obsidian Bases."
+    }
+  ],
+  "verification": {
+    "level": "documentation-reviewed",
+    "date": "2026-11-01",
+    "scope": {
+      "en": "Primary resource page and short description.",
+      "zh-cn": "资源原始页面与简短介绍。"
+    },
+    "limitations": {
+      "en": "Source review only.",
+      "zh-cn": "来源核对。"
+    }
+  },
+  "related": [],
+  "assets": [],
+  "revision": 1,
+  "locales": {
+    "en": {
+      "title": "Bases Helper Guides",
+      "summary": "Practical Bases guides for reading trackers, formulas, date grouping and filters, with example vaults.",
+      "status": "current",
+      "based_on_revision": 1,
+      "content_sha256": "02abe5edb394eab083d4bf83a407e552245c1ba687dfea99bfbcd3ec906c1026",
+      "review": "source-backed bilingual editorial review"
+    },
+    "zh-cn": {
+      "title": "Bases Helper Guides",
+      "summary": "通过阅读追踪、公式排错、日期分组和筛选示例学习 Obsidian Bases，并提供示例库。",
+      "status": "current",
+      "based_on_revision": 1,
+      "content_sha256": "e36f9b1090826b0c4a671c3cd2a53392a10a3124398c849fc0d54a6dd9840b3b",
+      "review": "source-backed bilingual editorial review"
+    }
+  }
+}
